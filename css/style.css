@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root {
+    /* Colors */
+    --bg: #fff;
+    --pearl: #84DCC6;
+    --aquamarine:#a5ffd6;
+    --peach: #ffc49E;
+    --coral: #ff8a6b;
+
+}
+
+body, html {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Playfair Display', serif;
+}
+
+main {
+    flex: 1 0 auto;
+    background-color: var(--bg);
+}
+
+/* Footer */
+
+footer {
+    flex-shrink: 0;
+    background-color: var(--peach);
+    display: flex;
+    flex-direction: row ;
+    justify-content: center;
+    align-items: center;
+    border-top: 5px solid var(--coral);
+}
+
+.social-icon {
+    height: 2rem;
+    margin: 1rem;
+}
+
+/* Navbar */
+
+.navbar {
+    background-color: var(--peach);
+}
