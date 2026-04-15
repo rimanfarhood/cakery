@@ -23,6 +23,7 @@ body {
 main {
     flex: 1 0 auto;
     background-color: var(--bg);
+    margin: 3% auto;
 }
 
 /* Footer */
@@ -44,6 +45,51 @@ footer {
 
 /* Navbar */
 
+
+
 .navbar {
     background-color: var(--peach);
+}
+
+.logo {
+    width: 18.75rem;
+}
+
+.menu {
+    justify-content: right;
+}
+
+/* home page */
+
+.intro {
+    margin: 3% auto;
+    text-align: center;
+    width: 66%;
+}
+
+.port {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    
+    justify-content: space-between;
+}
+
+.portfolio {
+    width: 28%;
+    margin: 3% auto;
+}
+
+.cakes {
+    width: 100%;
+    height: auto;
+    margin: 10px;
+}
+
+/* About us page */
+
+.about {
+    text-align: center;
+    width: 66%;
+    margin: auto;
 }

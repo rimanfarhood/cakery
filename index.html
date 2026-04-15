@@ -4,61 +4,94 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js"
-        integrity="sha512-nKXmKvJyiGQy343jatQlzDprflyB5c+tKCzGP3Uq67v+lmzfnZUi/ZT+fc6ITZfSC5HhaBKUIvr/nTLCV+7F+Q=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css"
         integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js"
+        integrity="sha512-nKXmKvJyiGQy343jatQlzDprflyB5c+tKCzGP3Uq67v+lmzfnZUi/ZT+fc6ITZfSC5HhaBKUIvr/nTLCV+7F+Q=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <title>Munamii Cakery</title>
 </head>
 
 <body>
     <header>
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <nav class="navbar navbar-expand-lg" t">
             <div class="container-fluid">
-                <a class="navbar-brand" href="#">Navbar</a>
+                <a class="navbar-brand" href="index.html"><img src="assets/icons/munamii-logo.svg" alt="logo"
+                        class="logo"></a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                     aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="menu collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav">
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Cakes</a>
+                            <a class="nav-link" href="cakes.html">Cakes</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">About Us</a>
+                            <a class="nav-link" href="about.html">About Us</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">contact</a>
+                            <a class="nav-link" href="contact.html">contact</a>
                         </li>
                     </ul>
-                    <form class="d-flex" role="search">
-                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-                        <button class="btn btn-outline-success" type="submit">Search</button>
-                    </form>
                 </div>
             </div>
         </nav>
     </header>
 
     <main>
-
+        <div class="intro">
+            <h1>Munamii Cakery</h1>
+            <p>
+                Hi! Welcome to Munamii Cakery! We offer you the most delicious cakes and cupcakes
+                for all kinds of events and celebrations. Browse around to discover what you would like
+                to buy.
+            </p>
+        </div>
+        <section class="port">
+            <div class="portfolio">
+                <img src="assets/images/cake1.jpg" alt="cake" class="cakes">
+                <p>Photo by <a
+                        href="https://unsplash.com/@uyaiabasi?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Yaya
+                        The Creator</a> on <a
+                        href="https://unsplash.com/photos/a-decorated-cake-on-a-gold-pedestal-on-a-table-mZl9B2eXGlQ?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+                </p>
+            </div>
+            <div class="portfolio">
+                <img src="assets/images/cake2.jpg" alt="" class="cakes">
+                <p>Photo by <a
+                        href="https://unsplash.com/@xokatierosario?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Katie
+                        Rosario</a> on <a
+                        href="https://unsplash.com/photos/pink-and-white-cake-on-white-ceramic-plate-QNyRp21hb5I?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+                </p>
+            </div>
+            <div class="portfolio">
+                <img src="assets/images/cake3.jpg" alt="" class="cakes">
+                <p>Photo by <a
+                        href="https://unsplash.com/@biglaughkitchen?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Deva
+                        Williamson</a> on <a
+                        href="https://unsplash.com/photos/macaroon-on-cake-tW0Ix_Ajg6Y?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+                </p>
+            </div>
+        </section>
     </main>
 
     <footer>
-        <a href="https://www.instagram.com/artbakery_sthlm/" target="_blank" rel="noopener" aria-label="Instagram - Opens in new tab">
+        <a href="https://www.instagram.com/artbakery_sthlm/" target="_blank" rel="noopener"
+            aria-label="Instagram - Opens in new tab">
             <img src="assets/icons/instagram.svg" alt="Instagram Icon" class="social-icon">
         </a>
-        <a href="https://www.facebook.com/popbakerysverige/?locale=sv_SE" target="_blank" rel="noopener" aria-label="Facebook - Opens in new tab">
+        <a href="https://www.facebook.com/popbakerysverige/?locale=sv_SE" target="_blank" rel="noopener"
+            aria-label="Facebook - Opens in new tab">
             <img src="assets/icons/facebook.svg" alt="Facebook Icon" class="social-icon">
         </a>
-        <a href="https://www.youtube.com/c/TheStationBakery" target="_blank" rel="noopener" aria-label="Youtube - Opens in new tab">
+        <a href="https://www.youtube.com/c/TheStationBakery" target="_blank" rel="noopener"
+            aria-label="Youtube - Opens in new tab">
             <img src="assets/icons/youtube-color-icon.svg" alt="Youtube Icon" class="social-icon">
         </a>
     </footer>
