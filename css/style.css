@@ -24,6 +24,7 @@ main {
     flex: 1 0 auto;
     background-color: var(--bg);
     margin: 3% auto;
+    text-align: center;
 }
 
 /* Footer */
@@ -88,8 +89,17 @@ footer {
 
 /* About us page */
 
-.about {
+.about, .contact {
     text-align: center;
     width: 66%;
     margin: auto;
+}
+
+.products {
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    margin: auto;
+    justify-content: space-evenly ;
 }
