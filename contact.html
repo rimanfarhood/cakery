@@ -47,17 +47,25 @@
     <main>
         <div class="contact">
             <h1 class="mb-5">CONTACT</h1>
-        <p>
-            Home delivery service: All the city of Stockholm (redacted) and Malmo (redacted) with
-            additional cost. <br>
-            <br>
-            Place to pick up order: Via la Costa Avenue. Blue Port gated neighbourhood. We will
-            send you the GPS Location via WhatsApp. <br>
-            <br>
-            Orders must be placed 2 days before for greater security, processing and availability. <br>
-            Tuesday to Saturday
-            9 a.m. at 2 p.m.
-        </p>
+            <p>
+                Home delivery service: All the city of Stockholm (redacted) and Malmo (redacted) with
+                additional cost. <br>
+                <br>
+                Place to pick up order: Via la Costa Avenue. Blue Port gated neighbourhood. We will
+                send you the GPS Location via WhatsApp. <br>
+                <br>
+                Orders must be placed 2 days before for greater security, processing and availability. <br>
+                Tuesday to Saturday
+                9 a.m. at 2 p.m.
+            </p>
+        </div>
+        <div class="contact-form">
+            <form action="" method="post" id="contact-form">
+                <input type="text" name="name" placeholder="Name" class="input" required>
+                <input type="email" name="email" placeholder="Email" class="input" required>
+                <textarea name="message" placeholder="Enter Message" class="input" required></textarea>
+                <button type="submit" class="btn contact-btn">Send</button>
+            </form>
         </div>
     </main>
 
@@ -75,6 +83,8 @@
             <img src="assets/icons/youtube-color-icon.svg" alt="Youtube Icon" class="social-icon">
         </a>
     </footer>
+    <<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js" defer></script>
+    <script src="js/main.js" defer></script>
 </body>
 
 </html>

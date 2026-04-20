@@ -125,3 +125,21 @@ footer {
     justify-content: space-evenly;
     margin: auto;
 }
+
+/* Contact Page */
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.input {
+    margin: 1em;
+    border-radius: 5px;
+    padding: 12px;
+}
+
+.contact-btn {
+    margin: 1em;
+    width: 50%;
+}
